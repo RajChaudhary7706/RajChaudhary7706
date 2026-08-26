@@ -17,6 +17,16 @@
 
 <br/>
 
+<div align="center">
+
+| 🎓 Year | 🧭 Core Focus | 📦 Featured Projects | 🌐 Domains |
+|:---:|:---:|:---:|:---:|
+| B.Tech, 3rd Year (2024–2028) | AI Engineering + Backend | 6 shipped | AI/LLM · Backend · Full-Stack · IoT |
+
+</div>
+
+<br/>
+
 ## 🚀 About Me
 
 ```yaml
@@ -79,6 +89,22 @@ IoT and embedded systems viewed through an ECE lens, as AI continues moving clos
 | 🏗️ **Architecture** | System Design, Distributed Systems |
 | 💻 **Software** | DSA, Full-Stack Development |
 | 🔩 **Hardware** | IoT, Embedded Systems (ECE background) |
+
+<br/>
+
+## 📈 Skill Proficiency
+
+Split honestly into what I build with confidently versus what I'm actively leveling up on:
+
+| Skill | Level | Notes |
+|---|---|---|
+| **REST API Design (Node.js/Express, FastAPI)** | 🟢🟢🟢🟢⚪ Comfortable | Built and shipped across 4+ projects with auth, middleware & error handling |
+| **Authentication & Security (JWT, OAuth, Firebase)** | 🟢🟢🟢🟢⚪ Comfortable | Token blacklisting, session caching, PII-aware handling |
+| **LangChain / LangGraph Agent Pipelines** | 🟢🟢🟢⚪⚪ Building | Multi-agent orchestration (Planner–Triage–Researcher–Executor–Critic) |
+| **RAG Pipelines & Vector Stores (ChromaDB)** | 🟢🟢🟢⚪⚪ Building | Applied to transcripts, email, and document retrieval |
+| **Model Context Protocol (MCP)** | 🟢🟢⚪⚪⚪ Exploring | Tool-calling agents reasoning over external services (Gmail) |
+| **System Design & Distributed Systems** | 🟢🟢⚪⚪⚪ Exploring | Studying gateway patterns, caching strategies, service decoupling |
+| **Embedded/IoT (ECE background)** | 🟢🟢⚪⚪⚪ Exploring | Foundational coursework, looking to bridge into AI-on-hardware |
 
 <br/>
 
@@ -189,6 +215,11 @@ flowchart TD
 ### 📬 Gmail MCP Assistant
 Agentic email assistant built on the Model Context Protocol, with a 5-agent LangGraph pipeline (**Planner → Triage → Researcher → Executor → Critic**) reasoning over Gmail.
 
+- Planner agent decomposes user intent before any tool call is made
+- Triage + Researcher agents pull context via RAG over ChromaDB before drafting actions
+- Critic agent reviews outputs for PII exposure before execution
+- Talks to Gmail through native MCP tool calls rather than a custom wrapper API
+
 **Stack:** FastAPI · LangGraph · Claude API · MCP SDK · ChromaDB · PostgreSQL · Redis · Google OAuth
 
 **Key concepts:** Multi-agent orchestration, MCP tool calling, RAG, PII-aware agent critique
@@ -200,6 +231,11 @@ Agentic email assistant built on the Model Context Protocol, with a 5-agent Lang
 
 ### 🧩 MultiAgentX
 Microservices platform orchestrating specialized AI agents behind a unified API gateway, with Firebase-authenticated sessions cached in Redis.
+
+- Single gateway routes requests to independently deployable agent services
+- Firebase Auth issues session tokens; Redis caches them to cut re-auth latency
+- Services are decoupled so individual agents can scale or redeploy independently
+- Dockerized for consistent local + deployment environments
 
 **Stack:** React · Node.js · Express · MongoDB · Redis · Firebase Auth · Docker
 
@@ -215,6 +251,11 @@ Microservices platform orchestrating specialized AI agents behind a unified API 
 ### 🎥 AI Video & Meeting Assistant Agent
 Transcribes and indexes video/audio content, then answers questions over it through a local RAG pipeline.
 
+- Whisper handles speech-to-text; transcripts are chunked and embedded into ChromaDB
+- Supports multiple STT/LLM backends (Sarvam AI, Mistral AI) for flexibility
+- Structured extraction pulls action items and key points, not just raw transcript
+- Streamlit front end for quick local Q&A over any indexed recording
+
 **Stack:** Python · LangChain · OpenAI Whisper · Sarvam AI · Mistral AI · ChromaDB · Streamlit
 
 **Key concepts:** Speech-to-text pipelines, RAG over transcripts, structured extraction
@@ -226,6 +267,11 @@ Transcribes and indexes video/audio content, then answers questions over it thro
 
 ### 📊 Visualization Agent
 Analyzes any public Python repository, traces its execution and dependencies, and generates AI-written architecture diagrams and risk analysis.
+
+- Combines static AST parsing with runtime tracing for a fuller dependency picture
+- GPT-4o-mini turns raw structural analysis into human-readable architecture notes
+- Outputs render as Mermaid.js diagrams directly in the React frontend
+- Flags risk areas (tight coupling, missing tests, circular imports) automatically
 
 **Stack:** FastAPI · React · GPT-4o-mini · Mermaid.js · AST parsing
 
@@ -241,6 +287,11 @@ Analyzes any public Python repository, traces its execution and dependencies, an
 ### 🚕 Uber Clone Backend
 Ride-booking backend with JWT-based authentication for riders and drivers, paired with an animated React frontend.
 
+- Separate auth flows and schemas for riders vs. drivers
+- Token blacklisting on logout to properly invalidate sessions, not just expire them
+- REST endpoints modeled around real ride lifecycle states (requested → accepted → in-transit → completed)
+- GSAP-driven animations on the frontend for a more polished demo experience
+
 **Stack:** Node.js · Express · MongoDB · JWT · React · GSAP
 
 **Key concepts:** Auth flows, token blacklisting, REST API design
@@ -253,6 +304,11 @@ Ride-booking backend with JWT-based authentication for riders and drivers, paire
 ### 🧰 ToolifyPro
 Full-stack PDF and image utility suite — merge, compress, split, and convert — deployed as a decoupled frontend/backend service.
 
+- Handles merge, compress, split, and format conversion in one unified toolset
+- CORS + Helmet configured to lock down the API surface in production
+- Frontend and backend deployed independently (Netlify + Render), demonstrating decoupled deployment
+- File uploads and processing handled without persisting sensitive user files longer than needed
+
 **Stack:** Node.js · Express · HTML/CSS/JS · Netlify · Render
 
 **Key concepts:** File handling, CORS/Helmet security, decoupled deployment
@@ -262,6 +318,24 @@ Full-stack PDF and image utility suite — merge, compress, split, and convert �
 </td>
 </tr>
 </table>
+
+<br/>
+
+## 🛤️ My Learning Journey
+
+```mermaid
+timeline
+    title From ECE to AI Engineering
+    2024 : Started B.Tech in ECE at IIIT Naya Raipur
+         : Built DSA foundations in C++
+    2024-2025 : Learned backend fundamentals — Node.js, Express, REST APIs
+              : Shipped first full-stack projects (Uber Clone, ToolifyPro)
+    2025 : Moved into AI engineering — LLMs, prompt engineering, RAG
+         : Built multi-agent systems with LangChain & LangGraph
+    2025-2026 : Explored Model Context Protocol (MCP) & agentic tool-calling
+              : Shipped Gmail MCP Assistant & Visualization Agent
+    Now : Deepening system design, distributed systems & production AI architecture
+```
 
 <br/>
 
