@@ -1,47 +1,54 @@
 <div align="center">
 
-# Raj Chaudhary
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:181717&height=200&section=header&text=Raj%20Chaudhary&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20in%20Progress%20%7C%20Backend%20Developer%20%7C%20Full-Stack%20Builder&descAlignY=55&descSize=18" width="100%"/>
 
-### AI Engineer in Progress • Backend Developer • Full-Stack Builder
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=0A66C2&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications+%F0%9F%A4%96;Designing+scalable+backend+systems+%E2%9A%99%EF%B8%8F;Exploring+LLMs%2C+RAG+%26+Agentic+AI+%F0%9F%A7%A0;Shipping+full-stack+products+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-Building AI-powered applications, backend systems, and full-stack products —
-exploring LLMs, RAG, agentic AI, and scalable software architecture along the way.
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-RajChaudhary7706-181717?style=for-the-badge&logo=github)](https://github.com/RajChaudhary7706)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Raj_Chaudhary-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/raj-chaudhary63)
 [![Email](https://img.shields.io/badge/Email-rajchaudhary6390%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajchaudhary6390@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=RajChaudhary7706&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS)](https://github.com/RajChaudhary7706)
 
 </div>
 
----
+<br/>
 
-## 🚀 Currently Building
+## 🚀 About Me
 
-- AI-powered applications using LLMs, RAG, and agentic workflows
-- Backend services with FastAPI, Node.js, and Express
-- Multi-agent systems using LangChain and LangGraph
-- Full-stack products with React and modern backend architectures
+```yaml
+role: AI Engineer in Progress · Backend Developer · Full-Stack Builder
+education: B.Tech, Electronics & Communication Engineering — IIIT Naya Raipur (2024–2028)
+focus: LLMs · RAG · Agentic AI · Multi-Agent Systems · Scalable Backend Architecture
+currently_building:
+  - AI-powered applications with LLMs, RAG & agentic workflows
+  - Backend services with FastAPI, Node.js & Express
+  - Multi-agent systems using LangChain & LangGraph
+  - Full-stack products with React and production-grade backends
+currently_exploring:
+  - Model Context Protocol (MCP) · System Design · Distributed Systems
+fun_fact: "ECE background, drifting steadily toward where AI meets hardware"
+```
 
-## 🧠 Currently Exploring
+<br/>
 
-`Agentic AI` · `LLM Application Architecture` · `LangGraph` · `RAG` · `FastAPI` · `System Design` · `Distributed Systems` · `Advanced Backend Engineering`
+## 🧠 What I Build
 
----
-
-## What I Build
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### 🤖 AI Systems
-LLM applications, RAG pipelines, and AI agents — from single-agent tools to multi-agent orchestration.
+LLM applications, RAG pipelines, and AI agents — from single-agent tools to full multi-agent orchestration with critique and planning loops.
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚙️ Backend Systems
-APIs, authentication, caching, databases, and service-oriented architectures.
+Production-style APIs, authentication, caching, database design, and service-oriented architecture built to scale.
 
 </td>
 </tr>
@@ -49,92 +56,74 @@ APIs, authentication, caching, databases, and service-oriented architectures.
 <td width="50%" valign="top">
 
 ### 🌐 Full-Stack Applications
-React frontends connected to production-oriented backend systems.
+React frontends wired to real backend systems — not just prototypes, but products with auth, state, and deployment in mind.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔌 Intelligent Hardware
-IoT and embedded systems, viewed through an ECE lens as AI moves closer to hardware.
+IoT and embedded systems viewed through an ECE lens, as AI continues moving closer to the hardware layer.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
 ## ⚡ Engineering Focus
 
-| Area           | What I'm Exploring                                 |
-| -------------- | ---------------------------------------------------- |
-| AI Engineering | LLMs, RAG, AI Agents, Multi-Agent Systems, MCP        |
-| Backend        | APIs, Authentication, Redis, Databases, Microservices |
-| Architecture   | System Design, Distributed Systems                    |
-| Software       | DSA, Full-Stack Development                           |
-| Hardware       | IoT, Embedded Systems (ECE background)                |
+| Area | What I'm Exploring |
+|---|---|
+| 🤖 **AI Engineering** | LLMs, RAG, AI Agents, Multi-Agent Systems, MCP |
+| ⚙️ **Backend** | REST APIs, Authentication, Redis, Databases, Microservices |
+| 🏗️ **Architecture** | System Design, Distributed Systems |
+| 💻 **Software** | DSA, Full-Stack Development |
+| 🔩 **Hardware** | IoT, Embedded Systems (ECE background) |
 
----
+<br/>
 
-## 🤖 AI Engineering
+## 🔄 How I Think About AI Systems
 
-```text
-LLMs
-  ↓
-Prompt Engineering
-  ↓
-RAG
-  ↓
-Tool Calling
-  ↓
-AI Agents
-  ↓
-Multi-Agent Systems
-  ↓
-Production AI Applications
+```mermaid
+flowchart LR
+    A[LLMs] --> B[Prompt Engineering]
+    B --> C[RAG]
+    C --> D[Tool Calling]
+    D --> E[AI Agents]
+    E --> F[Multi-Agent Systems]
+    F --> G[Production AI Applications]
+
+    style A fill:#0A66C2,color:#fff
+    style G fill:#181717,color:#fff
 ```
 
 Working with **LangChain**, **LangGraph**, **Anthropic Claude**, **OpenAI**, **Mistral AI**, **Hugging Face**, and the **Model Context Protocol (MCP)** to build RAG pipelines, tool-calling agents, and multi-agent orchestration.
 
----
+<br/>
 
-## ⚙️ Backend Engineering
+## ⚙️ How I Think About Backend Systems
 
-Building on REST APIs, authentication (JWT), caching, database design, and service-oriented architecture:
+```mermaid
+flowchart TD
+    Client([Client]) --> API[API Layer]
+    API --> Redis[(Redis Cache)]
+    API --> Services[Services]
+    Services --> DB[(Database)]
 
-```text
-                 ┌───────────────┐
-                 │     Client    │
-                 └───────┬───────┘
-                         ↓
-                 ┌───────────────┐
-                 │   API Layer   │
-                 └───────┬───────┘
-                         ↓
-             ┌───────────┴───────────┐
-             ↓                       ↓
-       ┌──────────┐             ┌──────────┐
-       │  Redis   │             │ Services │
-       └──────────┘             └────┬─────┘
-                                     ↓
-                              ┌──────────────┐
-                              │   Database   │
-                              └──────────────┘
+    style Client fill:#0A66C2,color:#fff
+    style DB fill:#181717,color:#fff
 ```
 
-**Currently working with:** REST APIs, Authentication, JWT, Redis, Caching, Database Design, ORM/ODM, Docker, System Design.
+**Currently working with:** REST APIs · Authentication (JWT) · Redis Caching · Database Design · ORM/ODM · Docker · System Design
 
-### How I think about AI systems
-
-```text
-User → Application → Agent → LLM → Tools / Retrieval → Knowledge Base → Response
-```
-
----
+<br/>
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
 
+**Languages**
+<br/>
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
@@ -142,7 +131,7 @@ User → Application → Agent → LLM → Tools / Retrieval → Knowledge Base 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **AI / GenAI**
-
+<br/>
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 ![Anthropic](https://img.shields.io/badge/Anthropic_Claude-D4A574?style=flat-square)
@@ -153,7 +142,7 @@ User → Application → Agent → LLM → Tools / Retrieval → Knowledge Base 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
 **Backend**
-
+<br/>
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -162,104 +151,123 @@ User → Application → Agent → LLM → Tools / Retrieval → Knowledge Base 
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Frontend**
-
+<br/>
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Databases**
-
+<br/>
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **DevOps / Tools**
-
+<br/>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 **AI / Data**
-
+<br/>
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
----
+</div>
+
+<br/>
 
 ## ⭐ Featured Projects
 
-### Gmail MCP Assistant
-Agentic email assistant built on the Model Context Protocol, with a 5-agent LangGraph pipeline (Planner → Triage → Researcher → Executor → Critic) reasoning over Gmail.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-**Stack:** FastAPI, LangGraph, Anthropic Claude API, MCP SDK, ChromaDB, PostgreSQL, Redis, Google OAuth
+### 📬 Gmail MCP Assistant
+Agentic email assistant built on the Model Context Protocol, with a 5-agent LangGraph pipeline (**Planner → Triage → Researcher → Executor → Critic**) reasoning over Gmail.
+
+**Stack:** FastAPI · LangGraph · Claude API · MCP SDK · ChromaDB · PostgreSQL · Redis · Google OAuth
 
 **Key concepts:** Multi-agent orchestration, MCP tool calling, RAG, PII-aware agent critique
 
-🔗 [Repository](https://github.com/RajChaudhary7706/GMAIL_MCP_ASSISTANT)
+[🔗 Repository](https://github.com/RajChaudhary7706/GMAIL_MCP_ASSISTANT)
 
----
+</td>
+<td width="50%" valign="top">
 
-### MultiAgentX
-A microservices platform for orchestrating specialized AI agents behind a unified API gateway, with Firebase-authenticated sessions cached in Redis.
+### 🧩 MultiAgentX
+Microservices platform orchestrating specialized AI agents behind a unified API gateway, with Firebase-authenticated sessions cached in Redis.
 
-**Stack:** React, Node.js, Express, MongoDB, Redis, Firebase Auth, Docker
+**Stack:** React · Node.js · Express · MongoDB · Redis · Firebase Auth · Docker
 
 **Key concepts:** API gateway pattern, reverse proxying, session caching, service decoupling
 
-🔗 [Repository](https://github.com/RajChaudhary7706/MultiAgentX)
+[🔗 Repository](https://github.com/RajChaudhary7706/MultiAgentX)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### AI Video & Meeting Assistant Agent
+### 🎥 AI Video & Meeting Assistant Agent
 Transcribes and indexes video/audio content, then answers questions over it through a local RAG pipeline.
 
-**Stack:** Python, LangChain, OpenAI Whisper, Sarvam AI, Mistral AI, ChromaDB, Streamlit
+**Stack:** Python · LangChain · OpenAI Whisper · Sarvam AI · Mistral AI · ChromaDB · Streamlit
 
 **Key concepts:** Speech-to-text pipelines, RAG over transcripts, structured extraction
 
-🔗 [Repository](https://github.com/RajChaudhary7706/Video_Assistant_Agent)
+[🔗 Repository](https://github.com/RajChaudhary7706/Video_Assistant_Agent)
 
----
+</td>
+<td width="50%" valign="top">
 
-### Visualization Agent
+### 📊 Visualization Agent
 Analyzes any public Python repository, traces its execution and dependencies, and generates AI-written architecture diagrams and risk analysis.
 
-**Stack:** FastAPI, React, OpenAI GPT-4o-mini, Mermaid.js, AST parsing
+**Stack:** FastAPI · React · GPT-4o-mini · Mermaid.js · AST parsing
 
 **Key concepts:** Static + runtime code analysis, dependency graphing, AI-generated documentation
 
-🔗 [Repository](https://github.com/RajChaudhary7706/Visualization_Agent)
+[🔗 Repository](https://github.com/RajChaudhary7706/Visualization_Agent)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Uber Clone Backend
-A ride-booking backend with JWT-based authentication for riders and drivers, paired with an animated React frontend.
+### 🚕 Uber Clone Backend
+Ride-booking backend with JWT-based authentication for riders and drivers, paired with an animated React frontend.
 
-**Stack:** Node.js, Express, MongoDB, JWT, React, GSAP
+**Stack:** Node.js · Express · MongoDB · JWT · React · GSAP
 
 **Key concepts:** Auth flows, token blacklisting, REST API design
 
-🔗 [Repository](https://github.com/RajChaudhary7706/Uber77)
+[🔗 Repository](https://github.com/RajChaudhary7706/Uber77)
 
----
+</td>
+<td width="50%" valign="top">
 
-### ToolifyPro
-A full-stack PDF and image utility suite — merge, compress, split, and convert — deployed as a decoupled frontend/backend service.
+### 🧰 ToolifyPro
+Full-stack PDF and image utility suite — merge, compress, split, and convert — deployed as a decoupled frontend/backend service.
 
-**Stack:** Node.js, Express, HTML/CSS/JS, Netlify, Render
+**Stack:** Node.js · Express · HTML/CSS/JS · Netlify · Render
 
 **Key concepts:** File handling, CORS/Helmet security, decoupled deployment
 
-🔗 [Repository](https://github.com/RajChaudhary7706/toolifypro)
+[🔗 Repository](https://github.com/RajChaudhary7706/toolifypro)
 
----
+</td>
+</tr>
+</table>
+
+<br/>
 
 ## 🧩 Problem Solving
 
-Practicing Data Structures & Algorithms in C++ across LeetCode, GeeksforGeeks, and CodeChef — building the fundamentals behind system design and backend engineering.
+Practicing Data Structures & Algorithms in C++ across **LeetCode**, **GeeksforGeeks**, and **CodeChef** — building the fundamentals behind system design and backend engineering.
 
 ## 🔌 Hardware + Software
 
@@ -267,34 +275,39 @@ ECE background with an interest in the space where AI meets hardware — IoT, em
 
 ## 🎓 Education
 
-**IIIT Naya Raipur**
-B.Tech — Electronics and Communication Engineering
-2024 – 2028
+**IIIT Naya Raipur** — B.Tech, Electronics and Communication Engineering (2024 – 2028)
 
----
+<br/>
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RajChaudhary7706&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=RajChaudhary7706&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RajChaudhary7706&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=RajChaudhary7706&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajChaudhary7706&layout=compact&theme=tokyonight&hide_border=true" width="35%"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RajChaudhary7706&theme=tokyonight&hide_border=true" width="85%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RajChaudhary7706&theme=tokyo-night&hide_border=true" width="90%"/>
 
 </div>
 
----
+<br/>
 
 ## 🤝 Let's Connect
+
+<div align="center">
+
+I'm open to collaborating on AI, backend, open-source, and engineering projects — reach out if something here overlaps with what you're building.
 
 [![GitHub](https://img.shields.io/badge/GitHub-RajChaudhary7706-181717?style=flat-square&logo=github)](https://github.com/RajChaudhary7706)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Raj_Chaudhary-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/raj-chaudhary63)
 [![Email](https://img.shields.io/badge/Email-rajchaudhary6390%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rajchaudhary6390@gmail.com)
 
-<div align="center">
+<br/>
 
-> Building at the intersection of AI, software engineering, and intelligent systems.
+> *Building at the intersection of AI, software engineering, and intelligent systems.*
 
-Open to collaborating on interesting AI, backend, open-source, and engineering projects.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:181717,100:0A66C2&height=100&section=footer" width="100%"/>
 
 </div>
