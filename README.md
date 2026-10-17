@@ -376,9 +376,6 @@ I'm open to collaborating on AI, backend, open-source, and engineering projects 
 
 [![GitHub](https://img.shields.io/badge/GitHub-RajChaudhary7706-181717?style=flat-square&logo=github)](https://github.com/RajChaudhary7706)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Raj_Chaudhary-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/raj-chaudhary63)
-[![Email](https://img.shields.io/badge/Email-rajchaudhary6390%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rajchaudhary6390@gmail.com)
-<br/>
-
 > *Building at the intersection of AI, software engineering, and intelligent systems.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:181717,100:0A66C2&height=100&section=footer" width="100%"/>
