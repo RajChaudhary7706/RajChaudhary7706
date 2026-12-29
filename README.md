@@ -19,7 +19,7 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 **A phone receptionist that speaks Hindi, English and Hinglish, and books real appointments.**
 
 - The model picks the tool; the server decides what is allowed. Nothing is booked, moved or cancelled until the caller says yes.
-- Overlapping bookings are rejected inside a database transaction, so two callers can't take the same slot.
+- Overlapping bookings are rejected inside a database transaction, so two callers can't take the same slot. An automated test checks this with two bookings at once.
 - If the model fails twice, the caller is transferred to a person or gets a callback.
 
 `TypeScript` `Fastify` `Twilio` `Gemini` `MySQL` `Prisma`
@@ -40,6 +40,7 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 
 - Every job is saved to PostgreSQL before it is queued, and a sweeper re-queues any that never reached Redis.
 - Failed jobs retry with exponential backoff and jitter, then move to a dead-letter queue that can be replayed.
+- Every change in a job's state is checked and written to an audit log. The sample PDF, email and video jobs are simulated.
 
 `TypeScript` `BullMQ` `Redis` `PostgreSQL` `Docker`
 
@@ -58,14 +59,15 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 
 - English is transcribed on your own machine with Whisper; Hinglish goes through Sarvam AI.
 - It pulls out decisions, open questions, and action items with owners and deadlines.
+- The transcript is indexed in ChromaDB, so you can ask about anything that was said.
 
 `Python` `LangChain` `Whisper` `Sarvam AI` `Mistral AI` `ChromaDB` `Streamlit`
 
 ## Tools I use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,redis,postgres,mysql,mongodb,prisma,docker,git&theme=dark&perline=8">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,redis,postgres,mysql,mongodb,prisma,docker,git&theme=light&perline=8" alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, React, Next.js, Redis, PostgreSQL, MySQL, MongoDB, Prisma, Docker and Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,tailwind,html,css,redis,postgres,mysql,mongodb,prisma,firebase,docker,git&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,tailwind,html,css,redis,postgres,mysql,mongodb,prisma,firebase,docker,git&theme=light&perline=10" alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, React, Next.js, Tailwind CSS, HTML, CSS, Redis, PostgreSQL, MySQL, MongoDB, Prisma, Firebase, Docker and Git">
 </picture>
 
 **For AI work:** LangGraph, LangChain, Hugging Face, Gemini, OpenAI, Mistral AI, Pinecone, ChromaDB, Whisper
