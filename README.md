@@ -66,8 +66,8 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 ## Tools I use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,tailwind,html,css,redis,postgres,mysql,mongodb,prisma,firebase,docker,git&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,tailwind,html,css,redis,postgres,mysql,mongodb,prisma,firebase,docker,git&theme=light&perline=10" alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, React, Next.js, Tailwind CSS, HTML, CSS, Redis, PostgreSQL, MySQL, MongoDB, Prisma, Firebase, Docker and Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Ccpp%2Cnodejs%2Cexpress%2Cfastapi%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss%2Credis%2Cpostgres%2Cmysql%2Cmongodb%2Cprisma%2Cfirebase%2Cdocker%2Cgit&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython%2Ccpp%2Cnodejs%2Cexpress%2Cfastapi%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss%2Credis%2Cpostgres%2Cmysql%2Cmongodb%2Cprisma%2Cfirebase%2Cdocker%2Cgit&theme=light&perline=10" alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, React, Next.js, Tailwind CSS, HTML, CSS, Redis, PostgreSQL, MySQL, MongoDB, Prisma, Firebase, Docker and Git">
 </picture>
 
 **For AI work:** LangGraph, LangChain, Hugging Face, Gemini, OpenAI, Mistral AI, Pinecone, ChromaDB, Whisper
