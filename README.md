@@ -7,11 +7,6 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 
 **[LinkedIn](https://linkedin.com/in/raj-chaudhary63)** · **[Email](mailto:rajchaudhary6390@gmail.com)** · **[All repositories](https://github.com/RajChaudhary7706?tab=repositories)**
 
-## Highlights
-
-- **Top 3 at the SEWA SETU Hackathon**, with an AI platform for government services that verifies documents, spots mismatches and helps citizens.
-- **400+ data structures and algorithms problems solved** across LeetCode, GeeksforGeeks and CodeChef.
-
 ## Featured projects
 
 ### [CallPilot AI](https://github.com/RajChaudhary7706/CallPilot-AI)
