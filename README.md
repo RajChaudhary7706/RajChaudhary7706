@@ -3,9 +3,14 @@
   <img src="assets/banner-light.svg" alt="Raj Chaudhary. I build AI agents and the backends that keep them reliable." width="100%">
 </picture>
 
-I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Raipur (2024–2028). Most of my work is LLM agents, RAG, and the queues, databases and APIs behind them.
+I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Raipur (2024–2028, CGPA 8.42/10). Most of my work is LLM agents, RAG, and the queues, databases and APIs behind them.
 
 **[LinkedIn](https://linkedin.com/in/raj-chaudhary63)** · **[Email](mailto:rajchaudhary6390@gmail.com)** · **[All repositories](https://github.com/RajChaudhary7706?tab=repositories)**
+
+## Highlights
+
+- **Top 3 at the SEWA SETU Hackathon**, with an AI platform for government services that verifies documents, spots mismatches and helps citizens.
+- **400+ data structures and algorithms problems solved** across LeetCode, GeeksforGeeks and CodeChef.
 
 ## Featured projects
 
@@ -23,10 +28,11 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 
 **One chat for text, PDFs and images, routed to eight specialised agents.**
 
-- A LangGraph router chooses between chat, coding, search, vision, image analysis, PDF, PDF question-answering and slides.
-- Auth, chat, agent and billing run as separate services behind one API gateway, with sessions kept in Redis.
+- Clear requests, such as coding questions and uploaded files, are routed by simple rules. An LLM decides the rest.
+- The API gateway checks each session in Redis and passes the user's ID on, so the services behind it don't log users in again.
+- Recent messages are cached in Redis for 24 hours, with MongoDB as the permanent store.
 
-`Node.js` `Express` `LangGraph` `React` `MongoDB` `Redis` `Pinecone`
+`Node.js` `Express` `LangGraph` `React` `MongoDB` `Redis` `Pinecone` `Firebase`
 
 ### [Distributed job queue](https://github.com/RajChaudhary7706/Distributed_Asynchronous_Task_Scheduler_and_Job_Queue_Engine)
 
@@ -41,7 +47,7 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
 
 **Paste a website link, then ask questions about what's on it.** [Try the live demo](https://vector-crawl-engine-6ilz.vercel.app/) (the server can take about 30 seconds to wake up).
 
-- A custom crawler collects the pages, and answers are drawn from the passages it finds.
+- A breadth-first crawler collects and cleans the pages, and answers are drawn from the passages it finds.
 - Each session's data is kept in its own Pinecone namespace.
 
 `Node.js` `React` `Pinecone` `Jina AI` `Gemini`
@@ -62,7 +68,7 @@ I'm a third-year B.Tech student in Electronics and Communication at IIIT Naya Ra
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,nodejs,express,fastapi,react,nextjs,redis,postgres,mysql,mongodb,prisma,docker,git&theme=light&perline=8" alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, React, Next.js, Redis, PostgreSQL, MySQL, MongoDB, Prisma, Docker and Git">
 </picture>
 
-**For AI work:** LangGraph, LangChain, Gemini, OpenAI, Mistral AI, Pinecone, ChromaDB, Whisper
+**For AI work:** LangGraph, LangChain, Hugging Face, Gemini, OpenAI, Mistral AI, Pinecone, ChromaDB, Whisper
 
 **Learning now:** Model Context Protocol, distributed systems, and AI on embedded hardware
 
